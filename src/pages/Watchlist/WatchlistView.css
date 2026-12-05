@@ -1,0 +1,223 @@
+.watchlist-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.watchlist-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.watchlist-header__eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-amber);
+}
+
+.watchlist-header__title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.watchlist-header__subtitle {
+  margin: 0.35rem 0 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.watchlist-stats {
+  display: flex;
+  gap: 0.85rem;
+}
+
+.watchlist-stat {
+  min-width: 84px;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.watchlist-stat strong {
+  display: block;
+  font-size: 1.35rem;
+  color: var(--accent-amber);
+}
+
+.watchlist-stat span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.watchlist-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.watchlist-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.watchlist-filter-input {
+  min-width: 240px;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.watchlist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.watchlist-row {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 1.25rem;
+  padding: 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.watchlist-row__poster-link {
+  display: block;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.watchlist-row__poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.watchlist-row__poster-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.watchlist-row__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.watchlist-row__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.watchlist-row__title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.watchlist-row__title a:hover {
+  color: var(--accent-amber);
+}
+
+.watchlist-row__meta {
+  margin: 0.2rem 0 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.watchlist-row__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.watchlist-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.watchlist-field select {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.38rem 0.65rem;
+}
+
+.star-rating {
+  display: inline-flex;
+  gap: 0.2rem;
+}
+
+.star-btn {
+  background: transparent;
+  border: none;
+  padding: 0.1rem 0.2rem;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  transition: color 0.15s ease, transform 0.12s ease;
+}
+
+.star-btn:hover {
+  transform: scale(1.15);
+  color: var(--accent-amber-hover);
+}
+
+.star-btn--active {
+  color: var(--accent-amber);
+}
+
+.watchlist-notes {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.watchlist-notes input {
+  flex: 1;
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-base);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .watchlist-row {
+    grid-template-columns: 1fr;
+  }
+
+  .watchlist-row__poster-link {
+    max-width: 140px;
+  }
+}
